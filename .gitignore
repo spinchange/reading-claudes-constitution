@@ -1,0 +1,14 @@
+# Anthropic's constitution PDF — kept locally as the citation source only.
+# The page links Anthropic's CDN; we don't redistribute the file.
+constitution.pdf
+
+# Working material kept out of the public site by default:
+# the Markdown source and the raw Codex/Gemini replies.
+# Delete these two lines if you'd rather publish them too.
+draft.md
+replies/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.tmp
